@@ -3,6 +3,7 @@
   "extends": [
     "config:recommended"
   ],
+  "semanticCommits": "enabled",
   "packageRules": [
     {
       "description": "补丁版本和小版本：打上 renovate 标签，由工作流自动合并",
